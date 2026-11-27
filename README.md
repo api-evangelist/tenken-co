@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Tenken is a community-driven platform where users log their daily work activities, share progress, and discover what others are working on. The service provides personal work logs, a public feed of recent entries, and tools for creating and managing individual work records. It aims to increase transparency and productivity by allowing users to showcase their projects and daily tasks in a simple, searchable format.
+Tenken is a community-driven platform where individuals log their daily work activities, share progress, and discover what others are working on. The service provides public work logs, enabling users to create personal journals, follow peers, and explore trends across various projects and topics. It emphasizes transparency, personal productivity, and social interaction around daily work habits.
 
-**Areas:** Company
+**Areas:** Company · WorkLog · Productivity · Community · Social · Platform
 
 ## Tenken on APIs.io
 
@@ -86,24 +86,23 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.tenken.co/)
-- [Sign up](https://www.tenken.co/join)
+- [Website](https://tenken.co/)
 - [GitHub](https://github.com/rryoung98)
 
 ## API Evangelist rating
 
-**Kin Score 5.1** — minimal · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 3.2** — minimal · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 46.4 |
+| Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 4.8 |
 | Developer ergonomics | 0.0 |
-| Access clarity | 10.6 |
+| Access clarity | 0.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 3.1** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -129,9 +128,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
 **Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
